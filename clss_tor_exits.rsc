@@ -1,4 +1,4 @@
-# Generated on Sun Dec  6 11:02:54 UTC 2026 by coding.lifestyle Studio
+# Generated on Sun Dec  6 23:02:54 UTC 2026 by coding.lifestyle Studio
 # https://github.com/lcwiek/mikrotik_repo
 /ip firewall address-list
 add list=clss_tor_exits address=112.145.239.76
@@ -87,6 +87,7 @@ add list=clss_tor_exits address=160.187.148.71
 add list=clss_tor_exits address=161.129.68.162
 add list=clss_tor_exits address=161.97.160.86
 add list=clss_tor_exits address=162.19.7.11
+add list=clss_tor_exits address=162.208.127.115
 add list=clss_tor_exits address=162.210.173.17
 add list=clss_tor_exits address=162.216.18.62
 add list=clss_tor_exits address=162.251.5.152
@@ -172,7 +173,6 @@ add list=clss_tor_exits address=185.121.170.61
 add list=clss_tor_exits address=185.125.169.75
 add list=clss_tor_exits address=185.129.61.1
 add list=clss_tor_exits address=185.129.61.10
-add list=clss_tor_exits address=185.129.61.129
 add list=clss_tor_exits address=185.129.61.2
 add list=clss_tor_exits address=185.129.61.3
 add list=clss_tor_exits address=185.129.61.4
@@ -538,7 +538,7 @@ add list=clss_tor_exits address=195.20.205.214
 add list=clss_tor_exits address=195.47.238.50
 add list=clss_tor_exits address=195.88.74.206
 add list=clss_tor_exits address=198.144.178.155
-add list=clss_tor_exits address=198.167.206.235
+add list=clss_tor_exits address=198.167.206.238
 add list=clss_tor_exits address=198.46.166.157
 add list=clss_tor_exits address=198.46.168.17
 add list=clss_tor_exits address=198.55.103.199
@@ -1037,7 +1037,6 @@ add list=clss_tor_exits address=46.165.194.73
 add list=clss_tor_exits address=46.165.243.36
 add list=clss_tor_exits address=46.167.244.241
 add list=clss_tor_exits address=46.232.251.191
-add list=clss_tor_exits address=46.247.108.163
 add list=clss_tor_exits address=5.104.86.6
 add list=clss_tor_exits address=5.135.200.35
 add list=clss_tor_exits address=5.196.129.57
@@ -1130,8 +1129,6 @@ add list=clss_tor_exits address=81.181.104.22
 add list=clss_tor_exits address=81.235.248.94
 add list=clss_tor_exits address=82.118.248.205
 add list=clss_tor_exits address=82.153.138.184
-add list=clss_tor_exits address=82.163.7.220
-add list=clss_tor_exits address=82.163.7.222
 add list=clss_tor_exits address=82.197.182.161
 add list=clss_tor_exits address=82.221.100.12
 add list=clss_tor_exits address=82.221.100.134
