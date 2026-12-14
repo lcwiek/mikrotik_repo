@@ -1,4 +1,4 @@
-# Generated on Sun Dec 13 23:02:51 UTC 2026 by coding.lifestyle Studio
+# Generated on Mon Dec 14 11:02:54 UTC 2026 by coding.lifestyle Studio
 # https://github.com/lcwiek/mikrotik_repo
 /ip firewall address-list
 add list=clss_tor_exits address=112.145.239.76
@@ -557,6 +557,7 @@ add list=clss_tor_exits address=194.180.188.149
 add list=clss_tor_exits address=194.32.107.172
 add list=clss_tor_exits address=194.48.248.57
 add list=clss_tor_exits address=194.53.137.102
+add list=clss_tor_exits address=194.53.137.156
 add list=clss_tor_exits address=194.53.137.42
 add list=clss_tor_exits address=194.55.167.14
 add list=clss_tor_exits address=195.176.3.23
@@ -972,6 +973,7 @@ add list=clss_tor_exits address=23.191.200.97
 add list=clss_tor_exits address=23.191.200.98
 add list=clss_tor_exits address=23.191.200.99
 add list=clss_tor_exits address=23.94.174.196
+add list=clss_tor_exits address=23.94.96.65
 add list=clss_tor_exits address=23.95.243.118
 add list=clss_tor_exits address=31.133.0.235
 add list=clss_tor_exits address=31.22.91.124
@@ -1007,7 +1009,6 @@ add list=clss_tor_exits address=45.133.73.14
 add list=clss_tor_exits address=45.133.73.184
 add list=clss_tor_exits address=45.133.73.28
 add list=clss_tor_exits address=45.133.73.35
-add list=clss_tor_exits address=45.133.9.43
 add list=clss_tor_exits address=45.137.201.100
 add list=clss_tor_exits address=45.137.201.54
 add list=clss_tor_exits address=45.137.69.13
