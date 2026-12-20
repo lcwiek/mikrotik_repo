@@ -1,4 +1,4 @@
-# Generated on Sun Dec 20 11:03:03 UTC 2026 by coding.lifestyle Studio
+# Generated on Sun Dec 20 23:02:52 UTC 2026 by coding.lifestyle Studio
 # https://github.com/lcwiek/mikrotik_repo
 /ip firewall address-list
 add list=clss_tor_relay address=1.248.96.163
@@ -282,7 +282,6 @@ add list=clss_tor_relay address=138.59.18.110
 add list=clss_tor_relay address=138.68.9.184
 add list=clss_tor_relay address=138.75.102.22
 add list=clss_tor_relay address=139.144.207.13
-add list=clss_tor_relay address=139.144.60.215
 add list=clss_tor_relay address=139.162.151.86
 add list=clss_tor_relay address=139.162.162.238
 add list=clss_tor_relay address=139.162.208.30
@@ -509,6 +508,7 @@ add list=clss_tor_relay address=146.59.18.128
 add list=clss_tor_relay address=146.59.197.114
 add list=clss_tor_relay address=146.59.229.225
 add list=clss_tor_relay address=146.59.231.210
+add list=clss_tor_relay address=146.59.3.170
 add list=clss_tor_relay address=146.59.44.132
 add list=clss_tor_relay address=146.59.84.110
 add list=clss_tor_relay address=146.59.84.114
@@ -1363,6 +1363,7 @@ add list=clss_tor_relay address=174.136.100.6
 add list=clss_tor_relay address=174.140.196.24
 add list=clss_tor_relay address=174.160.2.27
 add list=clss_tor_relay address=174.179.160.63
+add list=clss_tor_relay address=174.20.1.152
 add list=clss_tor_relay address=174.21.41.240
 add list=clss_tor_relay address=174.34.132.72
 add list=clss_tor_relay address=174.91.123.125
@@ -1431,7 +1432,6 @@ add list=clss_tor_relay address=176.98.22.123
 add list=clss_tor_relay address=177.100.211.144
 add list=clss_tor_relay address=177.106.209.172
 add list=clss_tor_relay address=177.92.41.170
-add list=clss_tor_relay address=177.96.215.13
 add list=clss_tor_relay address=178.104.0.229
 add list=clss_tor_relay address=178.104.53.232
 add list=clss_tor_relay address=178.104.6.4
@@ -1574,6 +1574,7 @@ add list=clss_tor_relay address=180.131.145.42
 add list=clss_tor_relay address=180.149.44.204
 add list=clss_tor_relay address=180.149.44.226
 add list=clss_tor_relay address=180.150.226.99
+add list=clss_tor_relay address=181.32.218.109
 add list=clss_tor_relay address=181.4.31.114
 add list=clss_tor_relay address=181.43.1.10
 add list=clss_tor_relay address=181.81.249.156
@@ -1646,9 +1647,7 @@ add list=clss_tor_relay address=185.122.167.50
 add list=clss_tor_relay address=185.122.186.16
 add list=clss_tor_relay address=185.122.186.178
 add list=clss_tor_relay address=185.122.186.195
-add list=clss_tor_relay address=185.122.186.241
 add list=clss_tor_relay address=185.122.186.242
-add list=clss_tor_relay address=185.122.186.243
 add list=clss_tor_relay address=185.122.186.244
 add list=clss_tor_relay address=185.123.53.16
 add list=clss_tor_relay address=185.124.240.109
@@ -1756,7 +1755,6 @@ add list=clss_tor_relay address=185.202.236.205
 add list=clss_tor_relay address=185.204.1.83
 add list=clss_tor_relay address=185.204.1.84
 add list=clss_tor_relay address=185.204.54.227
-add list=clss_tor_relay address=185.205.127.27
 add list=clss_tor_relay address=185.207.107.130
 add list=clss_tor_relay address=185.207.107.216
 add list=clss_tor_relay address=185.209.178.23
@@ -1766,6 +1764,7 @@ add list=clss_tor_relay address=185.210.68.103
 add list=clss_tor_relay address=185.212.149.16
 add list=clss_tor_relay address=185.213.175.43
 add list=clss_tor_relay address=185.213.19.228
+add list=clss_tor_relay address=185.215.237.229
 add list=clss_tor_relay address=185.216.35.222
 add list=clss_tor_relay address=185.217.2.225
 add list=clss_tor_relay address=185.217.2.226
@@ -2030,6 +2029,7 @@ add list=clss_tor_relay address=185.245.83.25
 add list=clss_tor_relay address=185.246.128.157
 add list=clss_tor_relay address=185.246.128.161
 add list=clss_tor_relay address=185.246.130.62
+add list=clss_tor_relay address=185.246.131.35
 add list=clss_tor_relay address=185.246.131.52
 add list=clss_tor_relay address=185.246.188.114
 add list=clss_tor_relay address=185.246.188.149
@@ -2130,7 +2130,6 @@ add list=clss_tor_relay address=188.109.186.232
 add list=clss_tor_relay address=188.119.122.43
 add list=clss_tor_relay address=188.126.83.38
 add list=clss_tor_relay address=188.127.197.42
-add list=clss_tor_relay address=188.136.253.97
 add list=clss_tor_relay address=188.136.46.4
 add list=clss_tor_relay address=188.138.112.60
 add list=clss_tor_relay address=188.141.60.190
@@ -2210,6 +2209,7 @@ add list=clss_tor_relay address=189.168.246.136
 add list=clss_tor_relay address=189.230.190.140
 add list=clss_tor_relay address=189.231.184.191
 add list=clss_tor_relay address=189.238.124.226
+add list=clss_tor_relay address=189.6.122.171
 add list=clss_tor_relay address=190.103.179.109
 add list=clss_tor_relay address=190.103.179.5
 add list=clss_tor_relay address=190.103.179.98
@@ -2236,7 +2236,6 @@ add list=clss_tor_relay address=190.211.254.97
 add list=clss_tor_relay address=190.22.56.137
 add list=clss_tor_relay address=190.244.13.68
 add list=clss_tor_relay address=190.244.92.124
-add list=clss_tor_relay address=190.252.155.236
 add list=clss_tor_relay address=190.31.146.250
 add list=clss_tor_relay address=190.97.165.151
 add list=clss_tor_relay address=191.101.236.38
@@ -2649,7 +2648,6 @@ add list=clss_tor_relay address=194.164.90.13
 add list=clss_tor_relay address=194.164.91.168
 add list=clss_tor_relay address=194.164.94.38
 add list=clss_tor_relay address=194.180.157.6
-add list=clss_tor_relay address=194.180.188.149
 add list=clss_tor_relay address=194.180.191.93
 add list=clss_tor_relay address=194.182.179.34
 add list=clss_tor_relay address=194.195.211.137
@@ -2737,8 +2735,8 @@ add list=clss_tor_relay address=195.47.238.176
 add list=clss_tor_relay address=195.47.238.177
 add list=clss_tor_relay address=195.47.238.50
 add list=clss_tor_relay address=195.52.143.49
-add list=clss_tor_relay address=195.52.148.236
 add list=clss_tor_relay address=195.52.22.146
+add list=clss_tor_relay address=195.52.26.201
 add list=clss_tor_relay address=195.58.146.226
 add list=clss_tor_relay address=195.58.146.70
 add list=clss_tor_relay address=195.58.58.72
@@ -2750,13 +2748,14 @@ add list=clss_tor_relay address=195.90.211.8
 add list=clss_tor_relay address=195.90.215.10
 add list=clss_tor_relay address=195.90.215.149
 add list=clss_tor_relay address=196.200.160.95
+add list=clss_tor_relay address=197.118.109.54
 add list=clss_tor_relay address=198.100.153.18
 add list=clss_tor_relay address=198.12.97.252
 add list=clss_tor_relay address=198.140.141.51
 add list=clss_tor_relay address=198.140.141.52
 add list=clss_tor_relay address=198.144.178.155
-add list=clss_tor_relay address=198.167.206.135
-add list=clss_tor_relay address=198.167.206.188
+add list=clss_tor_relay address=198.167.206.157
+add list=clss_tor_relay address=198.167.206.195
 add list=clss_tor_relay address=198.167.206.208
 add list=clss_tor_relay address=198.180.150.9
 add list=clss_tor_relay address=198.23.133.146
@@ -2807,6 +2806,7 @@ add list=clss_tor_relay address=199.244.183.78
 add list=clss_tor_relay address=199.247.22.123
 add list=clss_tor_relay address=199.247.4.86
 add list=clss_tor_relay address=199.58.81.140
+add list=clss_tor_relay address=2.245.46.235
 add list=clss_tor_relay address=2.27.154.7
 add list=clss_tor_relay address=2.27.170.185
 add list=clss_tor_relay address=2.27.252.117
@@ -3139,6 +3139,7 @@ add list=clss_tor_relay address=212.34.148.78
 add list=clss_tor_relay address=212.47.229.2
 add list=clss_tor_relay address=212.47.233.86
 add list=clss_tor_relay address=212.5.155.175
+add list=clss_tor_relay address=212.51.140.83
 add list=clss_tor_relay address=212.51.149.67
 add list=clss_tor_relay address=212.51.151.254
 add list=clss_tor_relay address=212.51.153.12
@@ -3176,13 +3177,14 @@ add list=clss_tor_relay address=213.130.153.80
 add list=clss_tor_relay address=213.138.109.144
 add list=clss_tor_relay address=213.144.135.21
 add list=clss_tor_relay address=213.144.135.22
+add list=clss_tor_relay address=213.144.142.203
 add list=clss_tor_relay address=213.144.142.24
 add list=clss_tor_relay address=213.144.142.26
 add list=clss_tor_relay address=213.144.152.169
 add list=clss_tor_relay address=213.144.157.231
 add list=clss_tor_relay address=213.144.67.55
 add list=clss_tor_relay address=213.162.140.61
-add list=clss_tor_relay address=213.162.144.50
+add list=clss_tor_relay address=213.162.143.110
 add list=clss_tor_relay address=213.163.196.82
 add list=clss_tor_relay address=213.163.70.234
 add list=clss_tor_relay address=213.164.193.245
@@ -3462,7 +3464,6 @@ add list=clss_tor_relay address=23.129.64.224
 add list=clss_tor_relay address=23.129.64.225
 add list=clss_tor_relay address=23.132.164.87
 add list=clss_tor_relay address=23.134.136.5
-add list=clss_tor_relay address=23.134.76.232
 add list=clss_tor_relay address=23.134.88.50
 add list=clss_tor_relay address=23.134.88.51
 add list=clss_tor_relay address=23.134.88.52
@@ -3945,11 +3946,10 @@ add list=clss_tor_relay address=40.160.99.173
 add list=clss_tor_relay address=40.160.99.49
 add list=clss_tor_relay address=40.233.126.36
 add list=clss_tor_relay address=40.233.79.17
-add list=clss_tor_relay address=41.66.64.12
+add list=clss_tor_relay address=41.66.65.205
 add list=clss_tor_relay address=41.66.81.216
 add list=clss_tor_relay address=43.108.44.140
 add list=clss_tor_relay address=43.132.169.64
-add list=clss_tor_relay address=43.173.37.52
 add list=clss_tor_relay address=43.224.181.168
 add list=clss_tor_relay address=43.228.174.250
 add list=clss_tor_relay address=43.228.174.251
@@ -4243,7 +4243,6 @@ add list=clss_tor_relay address=46.167.244.238
 add list=clss_tor_relay address=46.167.244.239
 add list=clss_tor_relay address=46.167.244.241
 add list=clss_tor_relay address=46.167.244.28
-add list=clss_tor_relay address=46.182.143.97
 add list=clss_tor_relay address=46.183.16.130
 add list=clss_tor_relay address=46.187.207.142
 add list=clss_tor_relay address=46.19.140.48
@@ -4365,6 +4364,7 @@ add list=clss_tor_relay address=5.187.240.42
 add list=clss_tor_relay address=5.189.158.176
 add list=clss_tor_relay address=5.189.173.8
 add list=clss_tor_relay address=5.189.176.236
+add list=clss_tor_relay address=5.193.187.216
 add list=clss_tor_relay address=5.196.129.56
 add list=clss_tor_relay address=5.196.129.57
 add list=clss_tor_relay address=5.196.222.40
@@ -4492,7 +4492,6 @@ add list=clss_tor_relay address=50.47.211.201
 add list=clss_tor_relay address=50.47.227.187
 add list=clss_tor_relay address=50.53.11.204
 add list=clss_tor_relay address=50.54.206.9
-add list=clss_tor_relay address=50.65.178.92
 add list=clss_tor_relay address=50.7.154.218
 add list=clss_tor_relay address=51.15.116.168
 add list=clss_tor_relay address=51.15.15.183
@@ -4574,6 +4573,7 @@ add list=clss_tor_relay address=51.38.132.52
 add list=clss_tor_relay address=51.38.238.54
 add list=clss_tor_relay address=51.38.54.48
 add list=clss_tor_relay address=51.38.68.21
+add list=clss_tor_relay address=51.38.82.57
 add list=clss_tor_relay address=51.6.144.133
 add list=clss_tor_relay address=51.6.69.37
 add list=clss_tor_relay address=51.68.123.207
@@ -4709,6 +4709,7 @@ add list=clss_tor_relay address=57.131.31.124
 add list=clss_tor_relay address=57.131.42.77
 add list=clss_tor_relay address=57.131.51.130
 add list=clss_tor_relay address=57.131.51.131
+add list=clss_tor_relay address=57.131.51.39
 add list=clss_tor_relay address=57.134.144.154
 add list=clss_tor_relay address=58.179.96.44
 add list=clss_tor_relay address=60.150.153.7
@@ -4721,7 +4722,6 @@ add list=clss_tor_relay address=62.141.35.212
 add list=clss_tor_relay address=62.141.42.89
 add list=clss_tor_relay address=62.143.107.208
 add list=clss_tor_relay address=62.144.226.141
-add list=clss_tor_relay address=62.155.192.45
 add list=clss_tor_relay address=62.16.137.108
 add list=clss_tor_relay address=62.163.93.182
 add list=clss_tor_relay address=62.164.141.96
@@ -5825,8 +5825,6 @@ add list=clss_tor_relay address=65.109.161.207
 add list=clss_tor_relay address=65.109.174.85
 add list=clss_tor_relay address=65.109.233.53
 add list=clss_tor_relay address=65.109.87.89
-add list=clss_tor_relay address=65.128.106.23
-add list=clss_tor_relay address=65.128.97.76
 add list=clss_tor_relay address=65.191.165.4
 add list=clss_tor_relay address=65.20.101.86
 add list=clss_tor_relay address=65.20.111.5
@@ -5917,7 +5915,6 @@ add list=clss_tor_relay address=68.175.139.45
 add list=clss_tor_relay address=68.183.163.215
 add list=clss_tor_relay address=68.183.241.156
 add list=clss_tor_relay address=68.183.47.126
-add list=clss_tor_relay address=68.209.149.47
 add list=clss_tor_relay address=68.209.194.158
 add list=clss_tor_relay address=68.21.139.211
 add list=clss_tor_relay address=68.235.38.3
@@ -6160,6 +6157,7 @@ add list=clss_tor_relay address=79.137.34.95
 add list=clss_tor_relay address=79.141.165.172
 add list=clss_tor_relay address=79.141.174.124
 add list=clss_tor_relay address=79.141.175.229
+add list=clss_tor_relay address=79.142.79.61
 add list=clss_tor_relay address=79.143.177.192
 add list=clss_tor_relay address=79.147.123.49
 add list=clss_tor_relay address=79.16.254.203
@@ -6170,6 +6168,7 @@ add list=clss_tor_relay address=79.189.125.171
 add list=clss_tor_relay address=79.193.193.145
 add list=clss_tor_relay address=79.193.40.203
 add list=clss_tor_relay address=79.197.234.235
+add list=clss_tor_relay address=79.201.30.107
 add list=clss_tor_relay address=79.207.150.176
 add list=clss_tor_relay address=79.214.139.50
 add list=clss_tor_relay address=79.215.165.219
@@ -6369,6 +6368,7 @@ add list=clss_tor_relay address=82.73.85.84
 add list=clss_tor_relay address=83.0.60.229
 add list=clss_tor_relay address=83.108.183.201
 add list=clss_tor_relay address=83.134.6.33
+add list=clss_tor_relay address=83.135.166.24
 add list=clss_tor_relay address=83.136.107.38
 add list=clss_tor_relay address=83.136.211.242
 add list=clss_tor_relay address=83.143.119.148
@@ -6428,8 +6428,8 @@ add list=clss_tor_relay address=83.7.142.239
 add list=clss_tor_relay address=83.76.43.91
 add list=clss_tor_relay address=83.77.58.133
 add list=clss_tor_relay address=83.82.249.246
+add list=clss_tor_relay address=83.9.209.13
 add list=clss_tor_relay address=83.9.213.200
-add list=clss_tor_relay address=83.9.218.51
 add list=clss_tor_relay address=84.1.55.228
 add list=clss_tor_relay address=84.10.129.152
 add list=clss_tor_relay address=84.115.105.16
@@ -6439,6 +6439,7 @@ add list=clss_tor_relay address=84.139.2.88
 add list=clss_tor_relay address=84.139.40.194
 add list=clss_tor_relay address=84.149.15.24
 add list=clss_tor_relay address=84.156.119.142
+add list=clss_tor_relay address=84.158.0.13
 add list=clss_tor_relay address=84.16.224.227
 add list=clss_tor_relay address=84.167.232.229
 add list=clss_tor_relay address=84.168.220.45
@@ -6481,7 +6482,6 @@ add list=clss_tor_relay address=84.31.7.187
 add list=clss_tor_relay address=84.32.165.123
 add list=clss_tor_relay address=84.32.32.42
 add list=clss_tor_relay address=84.32.51.0
-add list=clss_tor_relay address=84.44.178.183
 add list=clss_tor_relay address=84.46.45.80
 add list=clss_tor_relay address=84.46.78.85
 add list=clss_tor_relay address=84.46.83.142
@@ -6505,7 +6505,6 @@ add list=clss_tor_relay address=85.121.123.106
 add list=clss_tor_relay address=85.121.124.113
 add list=clss_tor_relay address=85.121.126.117
 add list=clss_tor_relay address=85.121.126.67
-add list=clss_tor_relay address=85.121.126.73
 add list=clss_tor_relay address=85.121.126.74
 add list=clss_tor_relay address=85.121.126.75
 add list=clss_tor_relay address=85.121.244.107
@@ -6545,7 +6544,6 @@ add list=clss_tor_relay address=85.121.245.86
 add list=clss_tor_relay address=85.121.4.6
 add list=clss_tor_relay address=85.121.48.219
 add list=clss_tor_relay address=85.121.48.30
-add list=clss_tor_relay address=85.121.48.9
 add list=clss_tor_relay address=85.121.5.97
 add list=clss_tor_relay address=85.122.132.235
 add list=clss_tor_relay address=85.122.132.56
@@ -6566,7 +6564,7 @@ add list=clss_tor_relay address=85.190.254.137
 add list=clss_tor_relay address=85.190.99.111
 add list=clss_tor_relay address=85.195.208.144
 add list=clss_tor_relay address=85.195.230.248
-add list=clss_tor_relay address=85.195.253.142
+add list=clss_tor_relay address=85.195.242.77
 add list=clss_tor_relay address=85.201.110.63
 add list=clss_tor_relay address=85.201.242.49
 add list=clss_tor_relay address=85.206.244.148
@@ -6629,7 +6627,8 @@ add list=clss_tor_relay address=85.93.218.204
 add list=clss_tor_relay address=86.107.168.122
 add list=clss_tor_relay address=86.107.168.235
 add list=clss_tor_relay address=86.107.168.81
-add list=clss_tor_relay address=86.122.20.121
+add list=clss_tor_relay address=86.111.154.88
+add list=clss_tor_relay address=86.122.107.26
 add list=clss_tor_relay address=86.123.1.64
 add list=clss_tor_relay address=86.123.52.188
 add list=clss_tor_relay address=86.124.29.241
@@ -6719,7 +6718,7 @@ add list=clss_tor_relay address=87.142.102.46
 add list=clss_tor_relay address=87.16.155.25
 add list=clss_tor_relay address=87.162.230.133
 add list=clss_tor_relay address=87.212.76.159
-add list=clss_tor_relay address=87.223.226.98
+add list=clss_tor_relay address=87.223.228.233
 add list=clss_tor_relay address=87.229.115.23
 add list=clss_tor_relay address=87.229.85.197
 add list=clss_tor_relay address=87.229.95.183
@@ -6752,6 +6751,7 @@ add list=clss_tor_relay address=88.198.101.33
 add list=clss_tor_relay address=88.198.206.218
 add list=clss_tor_relay address=88.198.207.48
 add list=clss_tor_relay address=88.198.209.95
+add list=clss_tor_relay address=88.198.25.156
 add list=clss_tor_relay address=88.198.27.62
 add list=clss_tor_relay address=88.198.39.44
 add list=clss_tor_relay address=88.208.121.78
@@ -6787,6 +6787,7 @@ add list=clss_tor_relay address=88.99.94.194
 add list=clss_tor_relay address=88.99.96.157
 add list=clss_tor_relay address=88.99.99.98
 add list=clss_tor_relay address=89.0.6.52
+add list=clss_tor_relay address=89.0.61.248
 add list=clss_tor_relay address=89.100.212.29
 add list=clss_tor_relay address=89.100.220.119
 add list=clss_tor_relay address=89.106.71.100
@@ -6797,7 +6798,6 @@ add list=clss_tor_relay address=89.110.95.220
 add list=clss_tor_relay address=89.116.24.57
 add list=clss_tor_relay address=89.116.27.105
 add list=clss_tor_relay address=89.117.1.123
-add list=clss_tor_relay address=89.12.150.28
 add list=clss_tor_relay address=89.124.85.156
 add list=clss_tor_relay address=89.125.139.145
 add list=clss_tor_relay address=89.125.187.72
@@ -6845,7 +6845,6 @@ add list=clss_tor_relay address=89.221.215.23
 add list=clss_tor_relay address=89.221.219.123
 add list=clss_tor_relay address=89.231.102.37
 add list=clss_tor_relay address=89.234.157.254
-add list=clss_tor_relay address=89.246.103.238
 add list=clss_tor_relay address=89.246.51.134
 add list=clss_tor_relay address=89.247.2.44
 add list=clss_tor_relay address=89.247.26.76
@@ -6902,7 +6901,6 @@ add list=clss_tor_relay address=90.146.173.30
 add list=clss_tor_relay address=90.155.5.6
 add list=clss_tor_relay address=90.16.88.164
 add list=clss_tor_relay address=90.169.51.113
-add list=clss_tor_relay address=90.17.9.231
 add list=clss_tor_relay address=90.184.10.74
 add list=clss_tor_relay address=90.185.159.34
 add list=clss_tor_relay address=90.195.205.18
@@ -7028,8 +7026,8 @@ add list=clss_tor_relay address=92.116.232.227
 add list=clss_tor_relay address=92.116.233.208
 add list=clss_tor_relay address=92.116.96.219
 add list=clss_tor_relay address=92.117.141.153
+add list=clss_tor_relay address=92.117.21.161
 add list=clss_tor_relay address=92.117.21.75
-add list=clss_tor_relay address=92.117.23.100
 add list=clss_tor_relay address=92.117.247.190
 add list=clss_tor_relay address=92.118.127.18
 add list=clss_tor_relay address=92.118.39.123
@@ -7073,6 +7071,7 @@ add list=clss_tor_relay address=93.113.25.6
 add list=clss_tor_relay address=93.115.172.55
 add list=clss_tor_relay address=93.115.96.15
 add list=clss_tor_relay address=93.115.97.242
+add list=clss_tor_relay address=93.118.12.48
 add list=clss_tor_relay address=93.118.159.207
 add list=clss_tor_relay address=93.119.4.243
 add list=clss_tor_relay address=93.123.12.112
@@ -7091,6 +7090,7 @@ add list=clss_tor_relay address=93.185.97.203
 add list=clss_tor_relay address=93.200.2.149
 add list=clss_tor_relay address=93.213.57.160
 add list=clss_tor_relay address=93.220.101.98
+add list=clss_tor_relay address=93.226.131.226
 add list=clss_tor_relay address=93.245.90.81
 add list=clss_tor_relay address=93.31.68.14
 add list=clss_tor_relay address=93.44.138.85
@@ -7537,6 +7537,7 @@ add list=clss_tor_relay address=97.243.249.240
 add list=clss_tor_relay address=97.80.72.48
 add list=clss_tor_relay address=97.83.186.223
 add list=clss_tor_relay address=97.98.27.66
+add list=clss_tor_relay address=98.114.170.36
 add list=clss_tor_relay address=98.115.87.163
 add list=clss_tor_relay address=98.142.254.113
 add list=clss_tor_relay address=98.168.31.145
