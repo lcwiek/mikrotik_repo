@@ -1,4 +1,4 @@
-# Generated on Thu Dec 24 11:02:54 UTC 2026 by coding.lifestyle Studio
+# Generated on Thu Dec 24 23:03:05 UTC 2026 by coding.lifestyle Studio
 # https://github.com/lcwiek/mikrotik_repo
 /ip firewall address-list
 add list=clss_tor_exits address=113.20.28.236
@@ -100,6 +100,7 @@ add list=clss_tor_exits address=167.160.177.122
 add list=clss_tor_exits address=167.17.32.148
 add list=clss_tor_exits address=167.17.32.203
 add list=clss_tor_exits address=168.222.241.36
+add list=clss_tor_exits address=169.239.183.249
 add list=clss_tor_exits address=170.64.129.106
 add list=clss_tor_exits address=171.25.193.131
 add list=clss_tor_exits address=171.25.193.132
@@ -548,7 +549,7 @@ add list=clss_tor_exits address=195.20.205.214
 add list=clss_tor_exits address=195.47.238.50
 add list=clss_tor_exits address=195.88.74.206
 add list=clss_tor_exits address=198.144.178.155
-add list=clss_tor_exits address=198.167.206.183
+add list=clss_tor_exits address=198.167.206.168
 add list=clss_tor_exits address=198.167.206.212
 add list=clss_tor_exits address=198.46.166.157
 add list=clss_tor_exits address=198.46.168.17
@@ -1195,7 +1196,6 @@ add list=clss_tor_exits address=94.142.241.194
 add list=clss_tor_exits address=94.156.152.2
 add list=clss_tor_exits address=94.16.115.121
 add list=clss_tor_exits address=94.16.121.91
-add list=clss_tor_exits address=94.183.167.67
 add list=clss_tor_exits address=94.23.204.164
 add list=clss_tor_exits address=94.230.208.147
 add list=clss_tor_exits address=94.230.208.148
