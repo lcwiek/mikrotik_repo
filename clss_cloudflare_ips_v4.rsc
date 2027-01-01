@@ -1,4 +1,4 @@
-# Generated on Thu Dec 31 23:04:08 UTC 2026 by coding.lifestyle Studio
+# Generated on Fri Jan  1 11:02:58 UTC 2027 by coding.lifestyle Studio
 # https://github.com/lcwiek/mikrotik_repo
 /ip firewall address-list
 add list=clss_cloudflare_ips_v4 address=103.21.244.0/22
